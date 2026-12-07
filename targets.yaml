@@ -32,6 +32,7 @@ targets:
     aliases: [profesor-testing]
     description: Grafana de testing, organización Profesor. Usar para probar dashboards y alertas antes de llevarlos a prod.
 
+
   - id: testing-dataquality
     org_id: 29
     env: testing
@@ -48,7 +49,7 @@ targets:
     org: profesor
     url: https://report.gentletracking.com/
     token_env: GRAFANA_TOKEN_PROD_PROFESOR
-    mode: read
+    mode: confirm
     aliases: [profesor, profesor-prod]
     description: Grafana productivo, organización Profesor.
 
@@ -61,3 +62,115 @@ targets:
     mode: read
     aliases: [vitacura, vitacura-prod]
     description: Grafana productivo, organización Vitacura.
+
+  -
+
+  - id: testing-davila
+    org_id: 4
+    env: testing
+    org: davila
+    url: https://grafanatesting.cursor.cl/
+    token_env: GRAFANA_TOKEN_TESTING_DAVILA
+    mode: write
+    aliases: [davila-testing]
+    description: Grafana de testing, organización Clínica Dávila.
+
+  - id: prod-davila
+    org_id: 4
+    env: prod
+    org: davila
+    url: https://report.gentletracking.com/
+    token_env: GRAFANA_TOKEN_PROD_DAVILA
+    mode: read
+    aliases: [davila-prod, davila]
+    description: Grafana productivo, organización Clínica Dávila.
+
+  - id: testing-aramark
+    org_id: 7
+    env: testing
+    org: aramark
+    url: https://grafanatesting.cursor.cl/
+    token_env: GRAFANA_TOKEN_TESTING_ARAMARK
+    mode: write
+    aliases: [aramark-testing]
+    description: Grafana de testing, organización Aramark Corp.
+
+  - id: prod-aramark
+    org_id: 7
+    env: prod
+    org: aramark
+    url: https://report.gentletracking.com/
+    token_env: GRAFANA_TOKEN_PROD_ARAMARK
+    mode: confirm
+    aliases: [aramark-prod, aramark]
+    description: Grafana productivo, organización Aramark Corp.
+
+  - id: testing-finning
+    org_id: 9
+    env: testing
+    org: finning
+    url: https://grafanatesting.cursor.cl/
+    token_env: GRAFANA_TOKEN_TESTING_FINNING
+    mode: write
+    aliases: [finning-testing]
+    description: Grafana de testing, organización Finning.
+
+  - id: prod-finning
+    org_id: 9
+    env: prod
+    org: finning
+    url: https://report.gentletracking.com/
+    token_env: GRAFANA_TOKEN_PROD_FINNING
+    mode: confirm
+    aliases: [finning-prod, finning]
+    description: Grafana productivo, organización Finning.
+
+  - id: testing-clc
+    org_id: 10
+    env: testing
+    org: clc
+    url: https://grafanatesting.cursor.cl/
+    token_env: GRAFANA_TOKEN_TESTING_CLC
+    mode: write
+    aliases: [clc-testing]
+    description: Grafana de testing, organización CLC.
+
+  - id: prod-clc
+    org_id: 10
+    env: prod
+    org: clc
+    url: https://report.gentletracking.com/
+    token_env: GRAFANA_TOKEN_PROD_CLC
+    mode: confirm
+    aliases: [clc-prod, clc]
+    description: Grafana productivo, organización CLC.
+
+  - id: testing-vitacura
+    org_id: 6
+    env: testing
+    org: vitacura
+    url: https://grafanatesting.cursor.cl/
+    token_env: GRAFANA_TOKEN_TESTING_VITACURA
+    mode: write
+    aliases: [vitacura-testing]
+    description: Grafana de testing, organización Vitacura.
+
+  - id: prod-dataquality
+    org_id: 29
+    env: prod
+    org: dataquality
+    url: https://report.gentletracking.com/
+    token_env: GRAFANA_TOKEN_PROD_DATAQUALITY
+    mode: confirm
+    aliases: [dataquality-prod, dq-prod]
+    description: Grafana productivo, organización Data Quality. 
+  
+  - id: cassandra-prod
+    org_id: 1
+    env: prod
+    org: cassandra
+    url: https://grafana.soteiro.dev
+    token_env: GRAFANA_TOKEN_PROD_CASSANDRA
+    mode: confirm
+    aliases: [cassandra]
+    description: Grafana productivo, cassandra
